@@ -1,2 +1,5 @@
 # macOS Finder
 .DS_Store
+
+# local caches and editor files
+/.idea/
